@@ -1,0 +1,3 @@
+# Runtime: Python 3.10+ standard library only.
+# matplotlib is needed only for the PNG charts in the dashboard.
+matplotlib
